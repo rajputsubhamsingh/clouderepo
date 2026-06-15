@@ -1,0 +1,25 @@
+{
+  "name": "Star Refrigeration - Authorized Voltas Partner",
+  "short_name": "Star Refrigeration",
+  "description": "AC Service, AC Repair, AC Installation, Refrigerator Repair, Deep Freezer Repair & Washing Machine Repair in Gopalganj, Bihar. Authorized Voltas Partner with 10+ years experience.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F7FC",
+  "theme_color": "#0057B8",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
